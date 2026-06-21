@@ -21,17 +21,17 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </div>
         <StoreProvider>
           <header className="bg-white border-b border-slate-200 sticky top-0 z-10">
-            <div className="max-w-6xl mx-auto px-4 h-14 flex items-center gap-4 sm:gap-6">
-              <Link href="/" className="flex items-center gap-2 font-bold text-slate-900">
+            <div className="max-w-6xl mx-auto px-4 min-h-14 py-2 flex items-center gap-3 sm:gap-6 flex-wrap sm:flex-nowrap">
+              <Link href="/" className="flex items-center gap-2 font-bold text-slate-900 shrink-0">
                 <span className="grid place-items-center w-7 h-7 rounded-lg bg-violet-600 text-white text-sm">⚡</span>
                 FlowDeck
               </Link>
-              <nav className="flex items-center gap-1 text-sm">
-                <Link href="/" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Dashboard</Link>
-                <Link href="/flows" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Flows</Link>
-                <Link href="/runs" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Run&nbsp;log</Link>
-                <Link href="/connectors" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Connectors</Link>
-                <Link href="/alerts" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Alerts</Link>
+              <nav className="flex items-center gap-1 text-sm overflow-x-auto w-full sm:w-auto -mx-1 px-1">
+                <Link href="/" className="px-3 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap shrink-0">Dashboard</Link>
+                <Link href="/flows" className="px-3 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap shrink-0">Flows</Link>
+                <Link href="/runs" className="px-3 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap shrink-0">Run log</Link>
+                <Link href="/connectors" className="px-3 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap shrink-0">Connectors</Link>
+                <Link href="/alerts" className="px-3 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap shrink-0">Alerts</Link>
               </nav>
             </div>
           </header>
